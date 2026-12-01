@@ -58,7 +58,7 @@ public class IcuRecordView {
     @Column(name = "supply_name")
     private String supplyName;
 
-    /** HIS 视图新增列：快推量。非单次用药记录该值非空时，额外生成一条 status=快推 的执行记录 */
+    /** HIS 视图列：快推量。当前同步逻辑不使用，仅保留列映射与视图结构一致 */
     @Column(name = "fast_push_amount")
     private String fastPushAmount;
 
